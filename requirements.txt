@@ -1,0 +1,4 @@
+scapy                 # defender sniffing (optional; fallback exists)
+colorama              # pretty scanner output (optional)
+pytest                # tests
+aiofiles              # if you add async file operations

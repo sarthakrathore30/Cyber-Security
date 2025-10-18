@@ -1,0 +1,33 @@
+port-tools/                      # repo root
+├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
+├── pyproject.toml               # optional (poetry / build metadata)
+├── scripts/                     # convenience run scripts and helpers
+│   ├── run_scanner.sh
+│   ├── run_defender.sh
+│   ├── install_dev_env.sh
+│   └── docker_build_and_run.sh  # optional
+├── configs/
+│   ├── defender_example.yml     # runtime config for defender (thresholds, whitelist)
+│   └── scanner_example.json     # sample scanner presets
+├── tools/
+│   ├── port_scanner/            # scanner package (or keep single script)
+│   │   ├── __init__.py
+│   │   └── port_scanner.py      # refactor/entrypoint (wraps your script)
+│   └── port_defender/
+│       ├── __init__.py
+│       └── port_scan_defender.py   # existing script (or refactor into package)
+├── bin/                         # installed wrapper scripts (exposed CLI)
+│   ├── portscan
+│   └── portdefender
+├── logs/
+│   └── (runtime logs go here)
+├── tests/
+│   ├── test_scanner_basic.py
+│   └── test_defender_basic.py
+└── docs/
+    ├── usage_scanner.md
+    ├── usage_defender.md
+    └── architecture.md

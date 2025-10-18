@@ -1,0 +1,15 @@
+Team Name: SARTHAK RATHORE
+Members (Name - StudentID - Role):
+1. Sarthak Rathore - 2415001424 - Offensive Lead (Port Scanner)
+2. Sarthak Rathore - 2415001424 - Defensive Lead (Defender)
+
+
+Roles:
+- Offensive: develop and run the port scanner, implement safety checks, provide run-script and artifact collector.
+- Defensive: design detection & mitigation for scanning behavior (IDS signatures, rate limits, firewall rules), run-before/after metrics and provide logs.
+
+
+Contact: sarthak.work30@gmail.com
+
+
+Repository link: https://github.com/<org_or_user>/<repo-name>
